@@ -1,0 +1,40 @@
+{
+  "mcp_servers": [
+    {
+      "name": "GitHub Security MCP Server"
+    },
+    {
+      "name": "Cloudflare WAF MCP"
+    },
+    {
+      "name": "Check Point Quantum MCP"
+    },
+    {
+      "name": "Google Security Operations MCP"
+    },
+    {
+      "name": "Elastic Security MCP"
+    },
+    {
+      "name": "TheHive MCP"
+    },
+    {
+      "name": "MISP MCP"
+    },
+    {
+      "name": "Wireshark MCP"
+    },
+    {
+      "name": "Zeek MCP"
+    },
+    {
+      "name": "Suricata MCP"
+    },
+    {
+      "name": "OSQuery MCP"
+    },
+    {
+      "name": "DefectDojo MCP"
+    }
+  ]
+}

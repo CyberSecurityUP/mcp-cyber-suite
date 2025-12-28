@@ -1,0 +1,40 @@
+{
+  "mcp_servers": [
+    {
+      "name": "Volatility MCP"
+    },
+    {
+      "name": "Binary Ninja MCP (fosdickio)"
+    },
+    {
+      "name": "Binary Ninja MCP (MCPPhalanx)"
+    },
+    {
+      "name": "JADX AI MCP"
+    },
+    {
+      "name": "Ghidra MCP (suidpit)"
+    },
+    {
+      "name": "Ghidra MCP (LaurieWired)"
+    },
+    {
+      "name": "Ghidra MCP (jtang613)"
+    },
+    {
+      "name": "pyghidra-mcp"
+    },
+    {
+      "name": "APKTool MCP (SecFathy)"
+    },
+    {
+      "name": "APKTool MCP (zinja-coder)"
+    },
+    {
+      "name": "IDA Pro MCP"
+    },
+    {
+      "name": "Radare2 MCP"
+    }
+  ]
+}

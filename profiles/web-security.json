@@ -1,0 +1,19 @@
+{
+  "mcp_servers": [
+    {
+      "name": "SQLMap MCP"
+    },
+    {
+      "name": "FFUF MCP"
+    },
+    {
+      "name": "Burp Suite MCP"
+    },
+    {
+      "name": "Nuclei MCP"
+    },
+    {
+      "name": "OWASP ZAP MCP"
+    }
+  ]
+}

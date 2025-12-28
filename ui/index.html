@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>MCP Cyber Suite Dashboard</title>
+<style>
+  body {
+    font-family: sans-serif;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+  }
+  th {
+    background-color: #f2f2f2;
+  }
+  .status-on {
+    color: green;
+  }
+  .status-off {
+    color: red;
+  }
+</style>
+</head>
+<body>
+
+<h1>MCP Cyber Suite Dashboard</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Category</th>
+      <th>Status</th>
+      <th>API Key</th>
+    </tr>
+  </thead>
+  <tbody id="server-list">
+  </tbody>
+</table>
+
+<script>
+  fetch('inventory/servers.json')
+    .then(response => response.json())
+    .then(data => {
+      const serverList = document.getElementById('server-list');
+      data.forEach(server => {
+        const row = document.createElement('tr');
+        const name = document.createElement('td');
+        const category = document.createElement('td');
+        const status = document.createElement('td');
+        const apiKey = document.createElement('td');
+
+        name.textContent = server.name;
+        category.textContent = server.category;
+
+        // TODO: Implement health checks
+        status.textContent = 'Unknown';
+        status.classList.add('status-off');
+
+        if (server.auth_required === 'y') {
+          apiKey.textContent = 'Required';
+        } else {
+          apiKey.textContent = 'Not required';
+        }
+
+        row.appendChild(name);
+        row.appendChild(category);
+        row.appendChild(status);
+        row.appendChild(apiKey);
+        serverList.appendChild(row);
+      });
+    });
+</script>
+
+</body>
+</html>

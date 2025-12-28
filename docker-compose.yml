@@ -1,0 +1,67 @@
+version: '3.8'
+
+services:
+  thehive:
+    image: thehiveproject/thehive4:latest
+    ports:
+      - "9000:9000"
+    environment:
+      - THEHIVE_SECRET=your_secret_key
+      - THEHIVE_ANALYZERS_CORTEX_URL=http://cortex:9001
+      - THEHIVE_ANALYZERS_CORTEX_KEY=your_cortex_api_key
+    depends_on:
+      - cortex
+  cortex:
+    image: thehiveproject/cortex:latest
+    ports:
+      - "9001:9001"
+  misp:
+    image: coolacid/misp-docker:latest
+    ports:
+      - "8443:443"
+    environment:
+      - MYSQL_USER=misp
+      - MYSQL_PASSWORD=misp
+      - MYSQL_DATABASE=misp
+      - MISP_ADMIN_EMAIL=admin@misp.local
+      - MISP_ADMIN_PASSWORD=admin
+  cuckoo:
+    image: cuckoosandbox/cuckoo:latest
+    ports:
+      - "8000:8000"
+      - "2042:2042"
+    volumes:
+      - ./cuckoo:/cuckoo
+  zeek:
+    image: blacktop/zeek:latest
+    ports:
+      - "7860:7860"
+  suricata:
+    image: jasonish/suricata:latest
+    ports:
+      - "5000:5000"
+  clamav:
+    image: clamav/clamav:latest
+    ports:
+      - "3310:3310"
+  defectdojo:
+    image: defectdojo/defectdojo-django:latest
+    ports:
+      - "8080:8080"
+    environment:
+      - DD_DATABASE_URL=postgresql://defectdojo:defectdojo@db:5432/defectdojo
+      - DD_SECRET_KEY=your_secret_key
+    depends_on:
+      - db
+  db:
+    image: postgres:13
+    environment:
+      - POSTGRES_USER=defectdojo
+      - POSTGRES_PASSWORD=defectdojo
+      - POSTGRES_DB=defectdojo
+  zap:
+    image: owasp/zap2docker-stable
+    ports:
+      - "8090:8090"
+      - "8091:8091"
+    command: zap.sh -daemon -port 8090 -host 0.0.0.0 -config api.key=your_zap_api_key

@@ -1,0 +1,220 @@
+{
+  "mcp_servers": [
+    {
+      "name": "Semgrep MCP",
+      "url": "http://localhost:8080"
+    },
+    {
+      "name": "Volatility MCP",
+      "command": ["python", "-m", "volatility_mcp"]
+    },
+    {
+      "name": "Binary Ninja MCP (fosdickio)",
+      "url": "http://localhost:8081"
+    },
+    {
+      "name": "Binary Ninja MCP (MCPPhalanx)",
+      "url": "http://localhost:8082"
+    },
+    {
+      "name": "JADX AI MCP",
+      "url": "http://localhost:8083"
+    },
+    {
+      "name": "dnstwist MCP",
+      "url": "http://localhost:8084"
+    },
+    {
+      "name": "Shodan MCP",
+      "url": "http://localhost:8085"
+    },
+    {
+      "name": "VirusTotal MCP (BurtTheCoder)",
+      "url": "http://localhost:8086"
+    },
+    {
+      "name": "VirusTotal MCP (emeryray2002)",
+      "url": "http://localhost:8087"
+    },
+    {
+      "name": "Ghidra MCP (suidpit)",
+      "url": "http://localhost:8088"
+    },
+    {
+      "name": "Ghidra MCP (LaurieWired)",
+      "url": "http://localhost:8089"
+    },
+    {
+      "name": "Ghidra MCP (jtang613)",
+      "url": "http://localhost:8090"
+    },
+    {
+      "name": "pyghidra-mcp",
+      "url": "http://localhost:8091"
+    },
+    {
+      "name": "APKTool MCP (SecFathy)",
+      "url": "http://localhost:8092"
+    },
+    {
+      "name": "APKTool MCP (zinja-coder)",
+      "url": "http://localhost:8093"
+    },
+    {
+      "name": "maigret MCP",
+      "url": "http://localhost:8094"
+    },
+    {
+      "name": "GitHub Security MCP Server",
+      "url": "http://localhost:8095"
+    },
+    {
+      "name": "SQLMap MCP",
+      "command": ["python", "-m", "sqlmap_mcp"]
+    },
+    {
+      "name": "FFUF MCP",
+      "command": ["python", "-m", "ffuf_mcp"]
+    },
+    {
+      "name": "Nmap MCP",
+      "command": ["python", "-m", "nmap_mcp"]
+    },
+    {
+      "name": "Masscan MCP",
+      "command": ["python", "-m", "masscan_mcp"]
+    },
+    {
+      "name": "Burp Suite MCP",
+      "url": "http://localhost:8096"
+    },
+    {
+      "name": "BloodHound MCP AI",
+      "url": "http://localhost:8097"
+    },
+    {
+      "name": "Hashcat MCP",
+      "command": ["python", "-m", "hashcat_mcp"]
+    },
+    {
+      "name": "Nuclei MCP",
+      "command": ["python", "-m", "nuclei_mcp"]
+    },
+    {
+      "name": "IDA Pro MCP",
+      "url": "http://localhost:8098"
+    },
+    {
+      "name": "AlienVault OTX MCP",
+      "url": "http://localhost:8099"
+    },
+    {
+      "name": "Cloudflare WAF MCP",
+      "url": "http://localhost:8100"
+    },
+    {
+      "name": "AKTO MCP",
+      "url": "http://localhost:8101"
+    },
+    {
+      "name": "Check Point Quantum MCP",
+      "url": "http://localhost:8102"
+    },
+    {
+      "name": "Google Security Operations MCP",
+      "url": "http://localhost:8103"
+    },
+    {
+      "name": "Elastic Security MCP",
+      "url": "http://localhost:8104"
+    },
+    {
+      "name": "Metasploit MCP",
+      "command": ["msfconsole"]
+    },
+    {
+      "name": "TheHive MCP",
+      "url": "http://localhost:9000"
+    },
+    {
+      "name": "MISP MCP",
+      "url": "https://localhost:8443"
+    },
+    {
+      "name": "YARA MCP",
+      "command": ["yara"]
+    },
+    {
+      "name": "Cuckoo Sandbox MCP",
+      "url": "http://localhost:8000"
+    },
+    {
+      "name": "Radare2 MCP",
+      "command": ["r2"]
+    },
+    {
+      "name": "Wireshark MCP",
+      "command": ["wireshark"]
+    },
+    {
+      "name": "Zeek MCP",
+      "url": "http://localhost:7860"
+    },
+    {
+      "name": "Suricata MCP",
+      "url": "http://localhost:5000"
+    },
+    {
+      "name": "OSQuery MCP",
+      "command": ["osqueryi"]
+    },
+    {
+      "name": "DefectDojo MCP",
+      "url": "http://localhost:8080"
+    },
+    {
+      "name": "OWASP ZAP MCP",
+      "url": "http://localhost:8090"
+    },
+    {
+      "name": "TruffleHog MCP",
+      "command": ["trufflehog"]
+    },
+    {
+      "name": "ClamAV MCP",
+      "url": "http://localhost:3310"
+    },
+    {
+      "name": "John the Ripper MCP",
+      "command": ["john"]
+    },
+    {
+      "name": "Hydra MCP",
+      "command": ["hydra"]
+    },
+    {
+      "name": "Kismet MCP",
+      "command": ["kismet"]
+    },
+    {
+      "name": "Bettercap MCP",
+      "command": ["bettercap"]
+    },
+    {
+      "name": "Subfinder MCP",
+      "command": ["subfinder"]
+    },
+    {
+      "name": "httpx MCP",
+      "command": ["httpx"]
+    },
+    {
+      "name": "Aircrack-ng MCP",
+      "command": ["aircrack-ng"]
+    },
+    {
+      "name": "Chrome DevTools",
+      "url": "http://localhost:9222"
+    }
+  ]
+}

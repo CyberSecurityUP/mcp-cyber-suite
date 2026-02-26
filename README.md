@@ -13,7 +13,7 @@ This repository contains a collection of MCP servers for cybersecurity, along wi
 
 1.  **Clone the repository:**
     ```
-    git clone https://github.com/your-username/mcp-cyber-suite.git
+    git clone https://github.com/CyberSecurityUP/mcp-cyber-suite
     cd mcp-cyber-suite
     ```
 
